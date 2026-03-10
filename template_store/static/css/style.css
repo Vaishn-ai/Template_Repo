@@ -1,0 +1,175 @@
+body{
+margin:0;
+font-family: 'Segoe UI', sans-serif;
+background:#0a0a0a;
+color:white;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+
+/* ===================== */
+/* NAVBAR */
+/* ===================== */
+
+.navbar{
+background:#000;
+border-bottom:1px solid #111;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.navbar-inner{
+display:flex;
+align-items:center;
+justify-content:space-between;
+height:70px;
+}
+
+/* LOGO */
+
+.logo a{
+font-size:24px;
+font-weight:bold;
+color:#ff1a1a;
+text-decoration:none;
+letter-spacing:1px;
+text-shadow:0 0 10px #ff1a1a;
+}
+
+
+/* NAV LINKS */
+
+.nav-links{
+display:flex;
+align-items:center;
+}
+
+.nav-links a{
+margin-left:30px;
+text-decoration:none;
+color:#ddd;
+font-size:15px;
+position:relative;
+transition:.3s;
+}
+
+
+/* UNDERLINE HOVER */
+
+.nav-links a::after{
+content:"";
+position:absolute;
+left:0;
+bottom:-6px;
+width:0;
+height:2px;
+background:#ff1a1a;
+transition:0.3s;
+box-shadow:0 0 8px #ff1a1a;
+}
+
+.nav-links a:hover::after{
+width:100%;
+}
+
+.nav-links a:hover{
+color:white;
+}
+
+
+/* EXPLORE BUTTON */
+
+.btn-premium{
+padding:8px 18px;
+background:#ff1a1a;
+color:white !important;
+border-radius:6px;
+margin-left:25px;
+text-decoration:none;
+transition:0.3s;
+}
+
+.btn-premium:hover{
+box-shadow:0 0 12px #ff1a1a;
+transform:translateY(-2px);
+}
+
+
+
+/* ===================== */
+/* FOOTER */
+/* ===================== */
+
+footer{
+background:#050505;
+margin-top:80px;
+padding:50px 0;
+border-top:1px solid #111;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:40px;
+}
+
+/* FOOTER LOGO */
+
+.footer-logo{
+font-size:22px;
+color:#ff1a1a;
+font-weight:bold;
+text-shadow:0 0 8px #ff1a1a;
+margin-bottom:10px;
+}
+
+/* FOOTER LINKS */
+
+.footer-links h4{
+margin-bottom:15px;
+color:white;
+}
+
+.footer-links a{
+display:block;
+color:#aaa;
+text-decoration:none;
+margin-bottom:8px;
+transition:.3s;
+}
+
+.footer-links a:hover{
+color:white;
+padding-left:6px;
+}
+
+/* FOOTER BOTTOM */
+
+.footer-bottom{
+margin-top:40px;
+text-align:center;
+font-size:14px;
+color:#777;
+border-top:1px solid #111;
+padding-top:20px;
+}
+
+
+/* ===================== */
+/* SCROLLBAR */
+/* ===================== */
+
+::-webkit-scrollbar{
+width:6px;
+}
+
+::-webkit-scrollbar-thumb{
+background:#ff1a1a;
+border-radius:10px;
+}

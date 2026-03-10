@@ -1,0 +1,140 @@
+/* ORDER PAGE */
+
+.order-container{
+width:90%;
+max-width:1100px;
+margin:auto;
+padding:60px 0;
+}
+
+.order-title{
+text-align:center;
+font-size:32px;
+margin-bottom:40px;
+position:relative;
+}
+
+.order-title::after{
+content:"";
+width:60px;
+height:3px;
+background:#ff1a1a;
+display:block;
+margin:10px auto;
+box-shadow:0 0 8px #ff1a1a;
+}
+
+
+/* WRAPPER */
+
+.order-wrapper{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+
+/* TEMPLATE PREVIEW */
+
+.template-preview{
+background:#111;
+padding:25px;
+border-radius:10px;
+text-align:center;
+border:1px solid #222;
+}
+
+.template-preview img{
+width:100%;
+height:260px;
+object-fit:cover;
+border-radius:8px;
+margin-bottom:15px;
+}
+
+.price{
+color:#ff1a1a;
+font-size:22px;
+font-weight:bold;
+}
+
+
+/* FORM */
+
+.order-form{
+background:#111;
+padding:30px;
+border-radius:10px;
+border:1px solid #222;
+}
+
+.order-form label{
+display:block;
+margin-top:15px;
+font-size:14px;
+}
+
+.order-form input{
+width:100%;
+padding:12px;
+margin-top:5px;
+background:#0a0a0a;
+border:1px solid #333;
+color:white;
+border-radius:6px;
+}
+
+.order-form input:focus{
+border-color:#ff1a1a;
+box-shadow:0 0 8px rgba(255,0,0,0.5);
+outline:none;
+}
+
+/* BUTTON */
+
+.order-form button{
+margin-top:20px;
+width:100%;
+padding:12px;
+background:#ff1a1a;
+border:none;
+color:white;
+border-radius:6px;
+cursor:pointer;
+transition:.3s;
+}
+
+.order-form button:hover{
+box-shadow:0 0 12px #ff1a1a;
+transform:translateY(-2px);
+}
+
+
+/* PAYMENT SECTION */
+
+.payment-section{
+margin-top:60px;
+text-align:center;
+}
+
+.qr{
+width:180px;
+margin:20px 0;
+border-radius:10px;
+}
+
+.upi{
+color:#ccc;
+font-size:14px;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.order-wrapper{
+grid-template-columns:1fr;
+}
+
+}

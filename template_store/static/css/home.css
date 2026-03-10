@@ -1,0 +1,162 @@
+/* GRID */
+
+.template-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:30px;
+padding:40px;
+}
+
+/* CARD */
+
+.template-card{
+background:#111;
+border-radius:12px;
+overflow:hidden;
+border:1px solid #222;
+transition:.3s;
+}
+
+/* PORTRAIT IMAGE */
+
+.template-image{
+width:100%;
+aspect-ratio: 3 / 4;   /* portrait ratio */
+overflow:hidden;
+}
+
+.template-image img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:.4s;
+}
+
+.template-card:hover img{
+transform:scale(1.08);
+}
+
+/* INFO */
+
+.template-info{
+padding:16px;
+text-align:center;
+}
+
+.price{
+color:#ff1a1a;
+font-weight:bold;
+}
+
+/* BUTTON */
+
+.btn-buy{
+display:inline-block;
+margin-top:10px;
+padding:8px 16px;
+background:#ff1a1a;
+color:white;
+text-decoration:none;
+border-radius:6px;
+transition:.3s;
+}
+
+.btn-buy:hover{
+box-shadow:0 0 10px #ff1a1a;
+transform:translateY(-2px);
+}
+
+/* FEATURED SLIDER */
+
+.featured-slider-section{
+padding:60px 0;
+text-align:center;
+}
+
+/* SLIDER CONTAINER */
+
+.slider-container{
+position:relative;
+display:flex;
+align-items:center;
+justify-content:center;
+overflow:hidden;
+}
+
+/* TRACK */
+
+.slider-track{
+display:flex;
+gap:25px;
+overflow-x:auto;
+scroll-behavior:smooth;
+padding:30px;
+}
+
+/* HIDE SCROLLBAR */
+
+.slider-track::-webkit-scrollbar{
+display:none;
+}
+
+/* CARD */
+
+.slider-card{
+flex:0 0 220px;
+height:380px;
+border-radius:16px;
+overflow:hidden;
+transition:.4s;
+position:relative;
+}
+
+.slider-card img{
+width:100%;
+height:100%;
+object-fit:cover;
+border-radius:16px;
+transition:.4s;
+}
+
+/* SIDE FADE EFFECT */
+
+.slider-card{
+opacity:.5;
+transform:scale(.9);
+}
+
+.slider-card:hover{
+opacity:1;
+transform:scale(1);
+box-shadow:0 0 20px rgba(255,0,0,0.5);
+}
+
+/* BUTTONS */
+
+.slider-btn{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+background:#111;
+border:none;
+color:white;
+font-size:22px;
+width:40px;
+height:40px;
+border-radius:50%;
+cursor:pointer;
+transition:.3s;
+}
+
+.slider-btn:hover{
+background:#ff1a1a;
+box-shadow:0 0 10px #ff1a1a;
+}
+
+.left{
+left:10px;
+}
+
+.right{
+right:10px;
+}

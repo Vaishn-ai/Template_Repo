@@ -1,0 +1,111 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+
+<link rel="stylesheet" href="{% static 'css/home.css' %}">
+
+<div class="home-container">
+
+    <!-- FEATURED TEMPLATES -->
+
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+        <script src="{% static 'js/slider.js' %}" defer></script>
+
+        <section class="featured-slider-section">
+
+        <h2 class="section-title">Featured Templates</h2>
+
+        <div class="slider-container">
+
+        <button class="slider-btn left" onclick="slideLeft()">❮</button>
+
+        <div class="slider-track" id="sliderTrack">
+
+        {% for template in featured %}
+
+        <a href="{% url 'template_detail' template.id %}" class="slider-card">
+
+        <img src="{{ template.preview_image.url }}" alt="{{ template.title }}">
+
+        </a>
+
+        {% endfor %}
+
+        </div>
+
+        <button class="slider-btn right" onclick="slideRight()">❯</button>
+
+        </div>
+
+        </section>
+
+
+    <!-- CATEGORIES -->
+
+    <section class="section">
+
+        <h2 class="section-title">Browse Categories</h2>
+
+        <div class="category-grid">
+
+            {% for cat in categories %}
+
+            <div class="category-card">
+                <h3>{{ cat.name }}</h3>
+            </div>
+
+            {% endfor %}
+
+        </div>
+
+    </section>
+
+
+    <!-- WHY CHOOSE US -->
+
+    <section class="section">
+
+        <h2 class="section-title">Why Choose Us</h2>
+
+        <div class="features">
+
+            <div class="feature-box">
+                <h3>Premium Designs</h3>
+                <p>Modern templates designed for every occasion.</p>
+            </div>
+
+            <div class="feature-box">
+                <h3>Easy Payment</h3>
+                <p>Secure and simple QR code payment.</p>
+            </div>
+
+            <div class="feature-box">
+                <h3>Instant Access</h3>
+                <p>Get your template quickly after payment.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CTA -->
+
+    <section class="cta">
+
+        <h2>Create Stunning Invitations Today</h2>
+
+        <p>Choose from our premium collection of digital templates.</p>
+
+        <a href="{% url 'templates' %}">
+            <button>Explore Templates</button>
+        </a>
+
+    </section>
+
+</div>
+
+{% endblock %}

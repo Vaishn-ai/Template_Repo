@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Templates{% endblock %}
+
+{% block content %}
+
+<link rel="stylesheet" href="{% static 'css/template_list.css' %}">
+
+<div class="templates-container">
+
+<h2 class="page-title">Explore Templates</h2>
+
+<!-- CATEGORY FILTER -->
+
+<div class="category-filter">
+
+<a href="{% url 'templates' %}" class="filter-btn">All</a>
+
+{% for cat in categories %}
+
+<a href="?category={{cat.id}}" class="filter-btn">
+{{cat.name}}
+</a>
+
+{% endfor %}
+
+</div>
+
+
+<!-- TEMPLATE GRID -->
+
+<div class="templates-grid">
+
+{% for template in templates %}
+
+<div class="template-card">
+
+<div class="template-image">
+
+<img src="{{template.preview_image.url}}" alt="{{template.title}}">
+
+</div>
+
+<div class="template-info">
+
+<h3>{{template.title}}</h3>
+
+<p class="price">₹{{template.price}}</p>
+
+<a href="/template/{{template.id}}" class="view-btn">
+View Details
+</a>
+
+</div>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</div>
+
+{% endblock %}

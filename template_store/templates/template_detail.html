@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Template Details{% endblock %}
+
+{% block content %}
+<link rel="stylesheet" href="{% static 'css/template_detail.css' %}">
+
+<div class="page-wrapper">
+  <div class="content-area">
+    <div class="template-page">
+
+      <!-- LEFT :: VIDEO -->
+      <div class="template-video">
+        {% if template.preview_video %}
+          <video controls muted loop playsinline>
+            <source src="{{ template.preview_video.url }}" type="video/mp4">
+          </video>
+        {% else %}
+          <img src="{{ template.preview_image.url }}" alt="Template Preview">
+        {% endif %}
+      </div>
+
+      <!-- RIGHT :: DETAILS -->
+      <div class="template-details">
+        <h1>{{ template.title }}</h1>
+        <p class="price">₹{{ template.price }}</p>
+        <p>{{ template.description }}</p>
+        <ul class="features">
+          <li>✔ High quality design</li>
+          <li>✔ Easy to customize</li>
+          <li>✔ Instant download</li>
+          <li>✔ Perfect for social media</li>
+        </ul>
+        <a href="/buy/{{template.id}}" class="buy-btn">Buy Template</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+{% endblock %}

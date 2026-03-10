@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Order Template{% endblock %}
+
+{% block content %}
+
+<link rel="stylesheet" href="{% static 'css/order_template.css' %}">
+
+<div class="order-container">
+
+<h2 class="order-title">Complete Your Order</h2>
+
+<div class="order-wrapper">
+
+<!-- TEMPLATE PREVIEW -->
+
+<div class="template-preview">
+
+<img src="{{template.preview_image.url}}" alt="{{template.title}}">
+
+<h3>{{template.title}}</h3>
+
+<p class="price">₹{{template.price}}</p>
+
+</div>
+
+
+<!-- ORDER FORM -->
+
+<div class="order-form">
+
+<form method="POST" enctype="multipart/form-data">
+
+{% csrf_token %}
+
+<label>Name</label>
+<input type="text" name="name" required>
+
+<label>Email</label>
+<input type="email" name="email" required>
+
+<label>Phone</label>
+<input type="text" name="phone" required>
+
+<label>Upload Payment Screenshot</label>
+<input type="file" name="payment" required>
+
+<button type="submit">Place Order</button>
+
+</form>
+
+</div>
+
+</div>
+
+
+<!-- PAYMENT SECTION -->
+
+<div class="payment-section">
+
+<h3>Scan to Pay</h3>
+
+<img src="{% static 'images/qr.png' %}" class="qr">
+
+<p class="upi">UPI ID : yourupi@upi</p>
+
+</div>
+
+</div>
+
+{% endblock %}

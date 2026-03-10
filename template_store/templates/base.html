@@ -1,0 +1,22 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>{% block title %}RedTemplate{% endblock %}</title>
+
+</head>
+
+<body>
+
+{% include 'navbar.html' %}
+
+{% block content %}
+
+{% endblock %}
+
+{% include 'footer.html' %}
+
+</body>
+</html>
